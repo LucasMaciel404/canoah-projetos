@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Canoah · Cardápio em livro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="lamp" aria-hidden="true"></div>
+
+  <header class="top">
+    <a href="../index.html" class="top__back">← projetos</a>
+    <p class="top__title">Cardápio · Canoah</p>
+    <a href="#" data-wa target="_blank" rel="noopener" class="top__wa">WhatsApp</a>
+  </header>
+
+  <main class="stage">
+    <div class="book-wrap"><div class="book" id="book" aria-label="Cardápio do Canoah em formato de livro"></div></div>
+  </main>
+
+  <nav class="controls" aria-label="Navegação do livro">
+    <button class="ctl" data-prev aria-label="Página anterior">←</button>
+    <select class="ctl ctl--select" data-jump aria-label="Ir para a seção"></select>
+    <span class="ctl ctl--count" data-count>1 / 1</span>
+    <button class="ctl" data-next aria-label="Próxima página">→</button>
+  </nav>
+  <p class="hint">arraste o canto da página, use as setas do teclado ou o sumário</p>
+
+  <script src="../assets/canoah-data.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

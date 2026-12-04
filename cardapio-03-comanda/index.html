@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#2a1a12" />
+  <title>Canoah · Cardápio comanda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Sorts+Mill+Goudy:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <a href="../index.html">← projetos</a>
+    <span>Canoah · cardápio</span>
+    <a href="#" data-wa target="_blank" rel="noopener">WhatsApp</a>
+  </header>
+
+  <nav class="jump" data-jump aria-label="Seções do cardápio"></nav>
+
+  <section class="intro">
+    <h1>Uma comanda,<br /><em>linha por linha.</em></h1>
+    <p>Role a página e o cardápio sai da impressora. Toque nos itens para anotar o que você quer pedir.</p>
+    <p class="intro__arrow" aria-hidden="true">↓</p>
+  </section>
+
+  <div class="layout">
+    <main class="paper-col">
+      <article class="paper" data-paper aria-label="Cardápio do Canoah em formato de comanda"></article>
+    </main>
+
+    <aside class="notes" data-notes aria-label="Seu bloquinho">
+      <button class="notes__toggle" data-notes-toggle aria-expanded="false">Bloquinho <b data-count>0</b></button>
+      <div class="notes__backdrop" data-notes-close aria-hidden="true"></div>
+      <div class="notes__body" role="dialog" aria-label="Bloquinho">
+        <span class="notes__handle" aria-hidden="true"></span>
+        <button class="notes__close" data-notes-close aria-label="Fechar o bloquinho">fechar</button>
+        <h2>Bloquinho</h2>
+        <p class="notes__hint">Isto não é um pedido. Mostre a lista para a equipe na mesa.</p>
+        <ol class="notes__list" data-list></ol>
+        <p class="notes__empty" data-list-empty>Nada anotado ainda. Toque em um item da comanda.</p>
+        <button class="notes__clear" data-clear>limpar</button>
+      </div>
+    </aside>
+  </div>
+
+  <div class="printer" data-printer aria-hidden="true">
+    <div class="printer__slot"></div>
+    <div class="printer__body">
+      <span class="printer__led"></span>
+      <span class="printer__label">CANOAH · impressora de cardápio</span>
+    </div>
+  </div>
+
+  <script src="../assets/canoah-data.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1D447C" />
+  <title>Canoah · Maré</title>
+  <meta name="description" content="Canoah, restaurante e bar em Paracuru. Na calçada mais charmosa de Paracuru." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,600&family=Sorts+Mill+Goudy:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="sky__stars" data-stars></div>
+    <div class="sky__moon"></div>
+  </div>
+
+  <header class="top" data-top>
+    <a href="#inicio" class="top__brand">Canoah</a>
+    <nav class="top__links" aria-label="Seções">
+      <a href="#cardapio">Cardápio</a><a href="#deriva">Fotos</a><a href="#vinhos">Vinhos</a>
+    </nav>
+    <a class="top__cta" data-wa href="#" target="_blank" rel="noopener">Fale conosco</a>
+  </header>
+
+  <main>
+    <!-- HERO (mantido): ondas em canvas que se deformam no mouse/dedo; toque faz ondulação -->
+    <section class="hero" id="inicio">
+      <canvas class="waves" data-waves aria-hidden="true"></canvas>
+      <div class="hero__text">
+        <p class="hero__pre">Paracuru · Ceará</p>
+        <h1 class="hero__title" data-title>Canoah</h1>
+        <p class="hero__lead">Na calçada mais charmosa de Paracuru.</p>
+      </div>
+      <div class="hero__cue" aria-hidden="true"><span class="only-fine">clique na água</span><span class="only-touch">toque na água</span> · role para anoitecer</div>
+    </section>
+
+    <!-- frase na linha do horizonte, com reflexo -->
+    <section class="horizon" aria-label="Apresentação">
+      <div class="horizon__sea">
+        <p class="horizon__text" data-rise>Quando a maré da tarde vira noite, a calçada <em>acende.</em></p>
+        <p class="horizon__text horizon__text--reflex" aria-hidden="true">Quando a maré da tarde vira noite, a calçada <em>acende.</em></p>
+      </div>
+      <p class="horizon__sub">Restaurante e bar em Paracuru. Drinks, petiscos para dividir, pratos para um e para dois, sobremesas e uma carta de vinhos de quatro países. <em>Feito por pessoas que amam servir.</em></p>
+    </section>
+
+    <!-- cardápio completo em abas -->
+    <section class="menu" id="cardapio">
+      <header class="menu__head">
+        <p class="kicker">O cardápio</p>
+        <h2 class="h2" data-reveal>Tábua das <em>marés</em></h2>
+        <p class="menu__hint"><span class="only-fine">Escolha uma seção.</span><span class="only-touch">Toque numa seção ou deslize o painel para os lados.</span></p>
+      </header>
+      <nav class="tabs" data-tabs aria-label="Seções do cardápio" role="tablist"></nav>
+      <div class="panel" data-panel role="tabpanel" aria-live="polite">
+        <div class="panel__body" data-panel-body></div>
+        <div class="panel__wipe" data-wipe aria-hidden="true">
+          <svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0,60 C150,10 300,110 450,60 C600,10 750,110 900,60 C1050,10 1200,110 1200,60 L1200,120 L0,120 Z" /></svg>
+        </div>
+      </div>
+      <p class="fine">Valores sob consulta pelo WhatsApp. Cobramos uma taxa de 10% de serviços. Tem alguma alergia ou restrição? Fale com a equipe antes de pedir.</p>
+    </section>
+
+    <!-- fotos à deriva -->
+    <section class="deriva" id="deriva" aria-label="Fotos da casa">
+      <div class="deriva__pin">
+        <div class="deriva__rail" data-rail>
+        <header class="deriva__head">
+          <p class="kicker">Fotos da casa</p>
+          <h2 class="h2" data-reveal>Ao sabor da <em>maré</em></h2>
+          <p class="deriva__hint"><span class="only-touch">deslize →</span></p>
+        </header>
+        <div class="deriva__track" data-track></div>
+        </div>
+        <svg class="deriva__line" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path data-line d="" /></svg>
+      </div>
+    </section>
+
+    <!-- vinhos por país -->
+    <section class="wines" id="vinhos">
+      <p class="kicker">Carta de vinhos</p>
+      <h2 class="h2" data-reveal>Quatro <em>portos</em></h2>
+      <p class="wines__glass" data-glass></p>
+      <div class="ports" data-ports></div>
+      <p class="fine">Aprecie com moderação. (+18) Venda e consumo proibidos para menores de 18 anos.</p>
+    </section>
+
+    <section class="shore" id="contato">
+      <h2 class="shore__title" data-reveal>Até a calçada.</h2>
+      <p class="shore__sign">Feito por pessoas que amam servir.</p>
+      <div class="shore__links">
+        <a data-wa href="#" target="_blank" rel="noopener" class="pill">WhatsApp <span data-wa-label></span></a>
+        <a data-ig href="#" target="_blank" rel="noopener" class="pill pill--ghost">Instagram @canoahrestaurante</a>
+      </div>
+      <canvas class="waves waves--foot" data-waves="foot" aria-hidden="true"></canvas>
+    </section>
+  </main>
+
+  <a class="buoy-cta" data-wa data-buoy href="#" target="_blank" rel="noopener">Fale conosco</a>
+
+  <footer class="foot">
+    <p>Canoah · Paracuru, Ceará</p>
+    <p data-credits></p>
+    <p><a href="../index.html">← todos os projetos</a></p>
+  </footer>
+
+  <script src="../assets/canoah-data.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

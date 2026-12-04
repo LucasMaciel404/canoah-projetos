@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Canoah · propostas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&family=Sorts+Mill+Goudy:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    :root { --noite: #0E3326; --palha: #F7EDD6; --ambar: #E9A825; --neon: #12C08A; --barro: #6B3420; --ceu: #1D447C; --folha: #2F6E46; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--noite); color: var(--palha); font-family: 'Josefin Sans', system-ui, sans-serif; font-weight: 300; padding: clamp(2rem, 6vw, 5rem) clamp(1rem, 5vw, 4rem); }
+    h1 { font-family: 'Sorts Mill Goudy', serif; font-weight: 400; font-size: clamp(2.6rem, 7vw, 5.5rem); line-height: 1; margin: 0; }
+    h1 em { color: var(--ambar); }
+    .lead { max-width: 60ch; opacity: .8; margin: 1.2rem 0 3rem; line-height: 1.6; }
+    h2 { font-size: .8rem; letter-spacing: .3em; text-transform: uppercase; color: var(--ambar); margin: 3rem 0 1rem; font-weight: 600; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+    a.card { position: relative; display: flex; flex-direction: column; gap: .5rem; min-height: 210px; padding: 1.4rem; border-radius: 18px; text-decoration: none; color: var(--palha); background: var(--c); border: 1px solid rgba(247,237,214,.15); overflow: hidden; transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; }
+    a.card::after { content: ''; position: absolute; inset: 0; background: radial-gradient(300px circle at var(--x, 50%) var(--y, 50%), rgba(255,255,255,.14), transparent 60%); opacity: 0; transition: opacity .3s; }
+    a.card:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -25px rgba(0,0,0,.7); }
+    a.card:hover::after { opacity: 1; }
+    .n { font-size: .7rem; letter-spacing: .25em; text-transform: uppercase; opacity: .75; }
+    .t { font-family: 'Sorts Mill Goudy', serif; font-size: 2rem; line-height: 1; }
+    .d { font-size: .9rem; opacity: .85; line-height: 1.45; }
+    .libs { margin-top: auto; font-size: .7rem; letter-spacing: .08em; opacity: .65; }
+    .dark { color: var(--noite) !important; }
+    footer { margin-top: 4rem; font-size: .8rem; opacity: .6; }
+  </style>
+</head>
+<body>
+  <h1>Canoah, <em>sete propostas</em></h1>
+  <p class="lead">Quatro landing pages com designs diferentes e três cardápios interativos, todos a partir do mesmo briefing. Só conteúdo confirmado: sem preços, endereço, horários ou história. Passe o mouse e role a página em cada um.</p>
+
+  <h2>Landing pages</h2>
+  <div class="grid">
+    <a class="card" style="--c:#0a271d" href="landing-01-gambiarra/index.html"><span class="n">01 · Luz da calçada</span><span class="t">Gambiarra</span><span class="d">Nome em tipografia no hero, fios de luz que balançam com o ponteiro, foco de luz revelando a folhagem e galeria horizontal presa ao scroll.</span><span class="libs">GSAP · ScrollTrigger · SplitText · Lenis · Canvas</span></a>
+    <a class="card dark" style="--c:#F7EDD6" href="landing-02-editorial/index.html"><span class="n">02 · Caderno de calçada</span><span class="t">Editorial</span><span class="d">Revista em papel palha pensada para o celular: capa com foto, nome que ocupa a largura e foge do dedo, atmosferas que trocam a foto ao rolar, capítulos em carrossel, atalhos no pé da tela.</span><span class="libs">GSAP · ScrollTrigger · SplitText · Lenis</span></a>
+    <a class="card" style="--c:#2F6E46" href="landing-03-folhagem/index.html"><span class="n">03 · Entre folhas</span><span class="t">Folhagem</span><span class="d">Cinco camadas de plantas geradas (costela-de-adão, bananeira, palmeira, samambaia, jiboia) que balançam com a brisa e se abrem como cortina revelando a mesa; cipó que cresce pela página.</span><span class="libs">GSAP · ScrollTrigger · SplitText · Lenis · SVG gerado</span></a>
+    <a class="card" style="--c:#1D447C" href="landing-04-mare/index.html"><span class="n">04 · Do entardecer à noite</span><span class="t">Maré</span><span class="d">Ondas em canvas que reagem ao mouse e ao toque, céu que anoitece com a página, frase com reflexo na água, cardápio completo em abas com troca em onda, fotos à deriva e vinhos por porto.</span><span class="libs">GSAP · ScrollTrigger · SplitText · Lenis · Canvas</span></a>
+  </div>
+
+  <h2>Cardápios</h2>
+  <div class="grid">
+    <a class="card" style="--c:#3d1d12" href="cardapio-01-livro/index.html"><span class="n">Cardápio 01</span><span class="t">Livro</span><span class="d">Livro de capa dura com páginas que viram de verdade (arraste o canto), sumário clicável, teclado e luz de luminária que segue o mouse.</span><span class="libs">StPageFlip · GSAP SplitText</span></a>
+    <a class="card" style="--c:#5a2c1a" href="cardapio-01-livro-v2/index.html"><span class="n">Cardápio 01 · v2</span><span class="t">Livro, versão 2</span><span class="d">O conteúdo é paginado de novo para cada tela: no celular, uma página por vez em tela cheia, virada com o dedo, sumário em gaveta e botões na zona do polegar; no desktop, livro aberto.</span><span class="libs">GSAP · paginação própria · 3D em CSS</span></a>
+    <a class="card dark" style="--c:#fbf7ee" href="cardapio-03-comanda/index.html"><span class="n">Cardápio 03</span><span class="t">Comanda</span><span class="d">Uma impressora no pé da tela imprime o cardápio linha por linha enquanto você rola. Toque nos itens para anotar no bloquinho (não é um pedido). No celular: barra de seções e bloquinho em gaveta.</span><span class="libs">GSAP ScrollTrigger · ScrambleText · Lenis</span></a>
+  </div>
+
+  <footer>Fotos oficiais do Canoah e fotos externas do Unsplash (créditos no rodapé de cada projeto). Feito por pessoas que amam servir.</footer>
+  <script>
+    document.querySelectorAll('a.card').forEach(c => c.addEventListener('pointermove', e => {
+      const r = c.getBoundingClientRect();
+      c.style.setProperty('--x', e.clientX - r.left + 'px'); c.style.setProperty('--y', e.clientY - r.top + 'px');
+    }));
+  </script>
+</body>
+</html>

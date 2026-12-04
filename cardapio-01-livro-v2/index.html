@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#3d1d12" />
+  <title>Canoah · Cardápio em livro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="lamp" aria-hidden="true"></div>
+
+  <header class="top">
+    <a href="../index.html" class="top__back" aria-label="Voltar para os projetos">←</a>
+    <p class="top__title">Cardápio <em>Canoah</em></p>
+    <a href="#" data-wa target="_blank" rel="noopener" class="top__wa">WhatsApp</a>
+  </header>
+
+  <main class="stage" data-stage>
+    <div class="book" data-book aria-label="Cardápio do Canoah em formato de livro" aria-roledescription="livro" aria-live="polite"></div>
+    <p class="hint" data-hint aria-hidden="true"><span class="hint__hand"></span><span data-hint-text>deslize para virar a página</span></p>
+  </main>
+
+  <nav class="bar" aria-label="Navegação do livro">
+    <div class="bar__progress" aria-hidden="true"><span data-progress></span></div>
+    <button class="bar__btn" data-prev aria-label="Página anterior">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+    </button>
+    <button class="bar__toc" data-toc-open aria-haspopup="dialog" aria-expanded="false">
+      <small data-where>Capa</small>
+      <b><span data-count>1 / 1</span> · sumário</b>
+    </button>
+    <button class="bar__btn" data-next aria-label="Próxima página">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
+  </nav>
+
+  <div class="sheet" data-sheet>
+    <div class="sheet__backdrop" data-toc-close></div>
+    <section class="sheet__panel" role="dialog" aria-label="Sumário">
+      <span class="sheet__handle" aria-hidden="true"></span>
+      <header class="sheet__head">
+        <h2>Sumário</h2>
+        <button class="sheet__close" data-toc-close>fechar</button>
+      </header>
+      <ol class="sheet__list" data-toc-list></ol>
+      <p class="sheet__fine" data-fine></p>
+    </section>
+  </div>
+
+  <script src="../assets/canoah-data.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
